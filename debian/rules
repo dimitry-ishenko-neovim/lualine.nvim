@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+# Do not execute the upstream makefile
+override_dh_auto_build:
+# Likewise
+override_dh_auto_test:
+

@@ -1,0 +1,5 @@
+doc usr/share/nvim-lualine
+examples usr/share/nvim-lualine
+lua usr/share/nvim-lualine
+README.md usr/share/doc/nvim-lualine
+THEMES.md usr/share/doc/nvim-lualine
