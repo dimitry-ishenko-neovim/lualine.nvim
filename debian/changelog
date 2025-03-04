@@ -1,4 +1,4 @@
-nvim-lualine (0.0.6+git20250208-1) UNRELEASED; urgency=medium
+neovim-lualine (0.0.6+git20250208-1) UNRELEASED; urgency=medium
 
   * Initial release. (Closes: #1099128)
 
