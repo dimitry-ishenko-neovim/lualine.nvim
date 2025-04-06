@@ -1,8 +1,9 @@
-neovim-lualine (0.0.6+git20250404-1) UNRELEASED; urgency=medium
+neovim-lualine (0.0.6+git20250404-1) unstable; urgency=medium
 
   * New upstream release
+  * Add d/salsa-ci.yml
 
- -- Matthias Geiger <werdahias@debian.org>  Sun, 06 Apr 2025 13:37:54 +0200
+ -- Matthias Geiger <werdahias@debian.org>  Sun, 06 Apr 2025 13:40:31 +0200
 
 neovim-lualine (0.0.6+git20250208-1) unstable; urgency=medium
 
