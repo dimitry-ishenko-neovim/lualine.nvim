@@ -1,5 +1,5 @@
-neovim-lualine (0.0.6+git20250208-1) UNRELEASED; urgency=medium
+neovim-lualine (0.0.6+git20250208-1) unstable; urgency=medium
 
   * Initial release. (Closes: #1099128)
 
- -- Matthias Geiger <werdahias@debian.org>  Sat, 22 Feb 2025 15:26:34 +0100
+ -- Matthias Geiger <werdahias@debian.org>  Tue, 04 Mar 2025 21:55:25 +0100
