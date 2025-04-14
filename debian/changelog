@@ -1,3 +1,9 @@
+neovim-lualine (0.0.6+git20250412-1) UNRELEASED; urgency=medium
+
+  * New upstream release
+
+ -- Matthias Geiger <werdahias@debian.org>  Mon, 14 Apr 2025 21:34:53 +0200
+
 neovim-lualine (0.0.6+git20250404-1) unstable; urgency=medium
 
   * New upstream release
