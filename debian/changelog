@@ -1,8 +1,9 @@
-neovim-lualine (0.0.6+git20250608-1) UNRELEASED; urgency=medium
+neovim-lualine (0.0.6+git20250608-1) experimental; urgency=medium
 
   * New upstream release
+  * d/control: Add Depends: git (Closes: #1108909)
 
- -- Matthias Geiger <werdahias@debian.org>  Tue, 08 Jul 2025 11:54:43 +0200
+ -- Matthias Geiger <werdahias@debian.org>  Tue, 08 Jul 2025 11:55:51 +0200
 
 neovim-lualine (0.0.6+git20250412-1) unstable; urgency=medium
 
