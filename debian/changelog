@@ -1,8 +1,9 @@
-neovim-lualine (0.0.6+git20251016-1) UNRELEASED; urgency=medium
+neovim-lualine (0.0.6+git20251016-1) unstable; urgency=medium
 
   * New upstream release
+  * d/control: Drop Rules-Require-Root field
 
- -- Matthias Geiger <werdahias@debian.org>  Sat, 15 Nov 2025 13:52:29 +0100
+ -- Matthias Geiger <werdahias@debian.org>  Sat, 15 Nov 2025 13:58:38 +0100
 
 neovim-lualine (0.0.6+git20250812-1) unstable; urgency=medium
 
