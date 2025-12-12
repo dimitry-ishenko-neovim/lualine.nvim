@@ -1,3 +1,10 @@
+neovim-lualine (1:0.0.6+git20251123-1.1) resolute; urgency=medium
+
+  * Add patch for git-less systems
+  * Fix install path
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Fri, 12 Dec 2025 12:16:05 -0500
+
 neovim-lualine (0.0.6+git20251123-1) unstable; urgency=medium
 
   * New upstream release
