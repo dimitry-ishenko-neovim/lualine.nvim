@@ -16,9 +16,9 @@ Architecture: all
 Depends: ${misc:Depends}, ${vim-addon:Depends}
 Recommends: git
 Description: fast and light statusbar for neovim
- lualine is a statusbar written for neovim, similar to airline.
- It's fast and highly configureable. A variety of themes are provided;
- see /usr/share/doc/nvim-lualine/THEMES.md. For configuration please refer
- to /usr/share/doc/nvim-lualine/README.md and :help lualine.
+ lualine is a statusbar written for neovim, similar to airline. It's fast and
+ highly configureable. A variety of themes are provided; see
+ /usr/share/doc/neovim-lualine/THEMES.md. For configuration please refer to
+ /usr/share/doc/neovim-lualine/README.md and :help lualine.
  .
  This is a neovim-only plugin.
