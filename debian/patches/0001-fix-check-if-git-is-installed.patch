@@ -1,0 +1,25 @@
+From a005589deb22cdbafe02fd4173f10906093d9949 Mon Sep 17 00:00:00 2001
+From: Dimitry Ishenko <dimitry.ishenko@gmail.com>
+Date: Thu, 11 Dec 2025 22:46:07 -0500
+Subject: [PATCH] fix: check if git is installed
+
+---
+ lua/lualine/components/diff/git_diff.lua | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/lua/lualine/components/diff/git_diff.lua b/lua/lualine/components/diff/git_diff.lua
+index c4f3efa..07eb19a 100644
+--- a/lua/lualine/components/diff/git_diff.lua
++++ b/lua/lualine/components/diff/git_diff.lua
+@@ -86,7 +86,7 @@ end
+ function M.update_diff_args()
+   -- Don't show git diff when current buffer doesn't have a filename
+   active_bufnr = tostring(vim.api.nvim_get_current_buf())
+-  if #vim.fn.expand('%') == 0 then
++  if #vim.fn.expand('%') == 0 or vim.fn.executable('git') == 0 then
+     M.diff_args = nil
+     git_diff = nil
+     return
+-- 
+2.43.0
+
