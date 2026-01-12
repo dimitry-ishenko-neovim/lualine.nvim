@@ -1,3 +1,9 @@
+neovim-lualine (1:0.0.6+git20251123-1.2) unstable; urgency=medium
+
+  * d/control: don't recommend git
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Mon, 12 Jan 2026 12:05:21 -0500
+
 neovim-lualine (1:0.0.6+git20251123-1.1) resolute; urgency=medium
 
   * Add patch for git-less systems
