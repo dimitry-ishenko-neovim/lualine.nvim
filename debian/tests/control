@@ -1,0 +1,5 @@
+Tests: run-tests
+
+Tests: upstream-tests
+Depends: @, neovim-plenary, git
+Restrictions: allow-stderr
