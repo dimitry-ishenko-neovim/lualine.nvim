@@ -1,3 +1,9 @@
+neovim-lualine (1:0.0.6+git20251123-2.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Mon, 30 Mar 2026 10:17:11 -0400
+
 neovim-lualine (0.0.6+git20251123-2) unstable; urgency=medium
 
   [ Carl Keinath ]
