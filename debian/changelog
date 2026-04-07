@@ -1,3 +1,9 @@
+neovim-lualine (1:0.0.6+git20251123-2.2) unstable; urgency=medium
+
+  * Add Debian Release workflow
+
+ -- Dimitry Ishenko <dimitry.ishenko@gmail.com>  Tue, 07 Apr 2026 15:14:24 -0400
+
 neovim-lualine (1:0.0.6+git20251123-2.1) unstable; urgency=medium
 
   * Non-maintainer upload.
